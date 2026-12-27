@@ -55,7 +55,7 @@ test-timings.json
 *.log
 pids
 *.cpuprofile
-npm-debug.log*
+pnpm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
@@ -85,3 +85,19 @@ __pycache__/
 htmlcov/
 
 PLAN.md
+
+# Browser test output
+**/test-results/
+**/playwright-report/
+
+# Local credentials and sensitive exports
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.dump
+*.sql.gz
+*-backup.sql
+backup.sql

@@ -1,0 +1,16 @@
+.git
+**/node_modules
+**/.next
+**/*.tsbuildinfo
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+**/*-backup.sql
+**/*.dump
+PLAN.md
