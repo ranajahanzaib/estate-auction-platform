@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS media(id uuid PRIMARY KEY DEFAULT gen_random_uuid(),estate_id uuid REFERENCES estates NOT NULL,storage_key text,content bytea,thumbnail bytea,created_at timestamptz NOT NULL DEFAULT now());

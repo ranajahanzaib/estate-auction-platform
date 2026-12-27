@@ -1,0 +1,1 @@
+ALTER TABLE refunds ADD COLUMN IF NOT EXISTS request_key text UNIQUE;

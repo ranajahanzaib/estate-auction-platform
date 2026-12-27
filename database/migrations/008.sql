@@ -1,0 +1,11 @@
+ALTER TABLE lots ADD COLUMN IF NOT EXISTS quantity integer NOT NULL DEFAULT 1 CHECK(quantity>0);
+ALTER TABLE lots ADD COLUMN IF NOT EXISTS dimensions text NOT NULL DEFAULT '';
+ALTER TABLE lots ADD COLUMN IF NOT EXISTS weight text NOT NULL DEFAULT '';
+ALTER TABLE lots ADD COLUMN IF NOT EXISTS brand text NOT NULL DEFAULT '';
+ALTER TABLE lots ADD COLUMN IF NOT EXISTS handling text NOT NULL DEFAULT '';
+ALTER TABLE lots ADD COLUMN IF NOT EXISTS disassembly boolean NOT NULL DEFAULT false;
+CREATE TABLE IF NOT EXISTS lot_images(id uuid PRIMARY KEY DEFAULT gen_random_uuid(),lot_id uuid REFERENCES lots NOT NULL,url text NOT NULL,position integer NOT NULL,UNIQUE(lot_id,position));
+CREATE TABLE IF NOT EXISTS notifications(id uuid PRIMARY KEY DEFAULT gen_random_uuid(),user_id uuid REFERENCES users NOT NULL,kind text NOT NULL,body text NOT NULL,dedupe_key text UNIQUE NOT NULL,read_at timestamptz,created_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS notification_preferences(user_id uuid PRIMARY KEY REFERENCES users,email_enabled boolean NOT NULL DEFAULT true);
+CREATE INDEX IF NOT EXISTS notifications_user_time ON notifications(user_id,created_at DESC);
+CREATE INDEX IF NOT EXISTS lots_search ON lots USING gin(to_tsvector('simple',title||' '||description||' '||category));
