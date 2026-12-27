@@ -92,7 +92,7 @@ pnpm install --frozen-lockfile
 pnpm --filter web run lint
 pnpm --filter web run typecheck
 pnpm --filter web run build
-pnpm exec playwright install chromium
+pnpm --filter web exec playwright install chromium
 pnpm --filter web run test:e2e
 ```
 
@@ -110,7 +110,7 @@ See the [operator guide](docs/operator-guide.md), [bidder guide](docs/bidder-gui
 
 ## Capture the showcase
 
-Start a fresh, disposable demo instance and install Chromium with `pnpm exec playwright install chromium` from the repository root. Set `DEMO_PASSWORD` to the local demo password, then run the capture command from the repository root.
+Start a fresh, disposable demo instance and install Chromium with `pnpm --filter web exec playwright install chromium` from the repository root. Set `DEMO_PASSWORD` to the local demo password, then run the capture command from the repository root.
 
 ```sh
 SHOWCASE_ALLOW_MUTATION=1 pnpm --filter web run showcase:capture

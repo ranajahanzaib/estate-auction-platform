@@ -69,6 +69,6 @@ jobs:
         with:
           version: 12.31.0
           run_install: false
-      - run: pnpm install --frozen-lockfile && pnpm exec playwright install --with-deps chromium && pnpm --filter web run test:e2e
+      - run: pnpm install --frozen-lockfile && pnpm --filter web exec playwright install --with-deps chromium && pnpm --filter web run test:e2e
       - if: always()
         run: docker compose logs --no-color
