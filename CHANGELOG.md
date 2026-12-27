@@ -1,7 +1,12 @@
 # Changelog
 
-All notable changes to this project will be documented in this file.
+Changes to LotNight are documented here.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+## Unreleased
 
-## [Unreleased]
+### Added
+
+- Self-hosted estate management, cataloging and timed auctions.
+- Bidder registration, proxy bidding and real-time auction updates.
+- Invoicing, payment integrations, pickup scheduling and disposition reporting.
+- Docker Compose deployment, operational documentation and automated tests.

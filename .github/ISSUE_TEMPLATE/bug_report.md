@@ -1,26 +1,29 @@
 ---
 name: Bug report
-about: Create a report to help us improve
-title: ''
+about: Report unexpected behavior
+title: ""
 labels: bug
-assignees: ''
+assignees: ""
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+## Description
 
-**To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '....'
-3. See error
+Describe the problem.
 
-**Expected behavior**
-A clear and concise description of what you expected to happen.
+## Steps to reproduce
 
-**Environment**
-- OS: [e.g. macOS 26.4.1, Windows 11, Ubuntu 24.04.4]
-- Version: [e.g. 1.0.0]
+List the steps needed to reproduce the behavior.
 
-**Additional context**
-Add any other context or screenshots here.
+## Expected behavior
+
+Describe what you expected to happen.
+
+## Environment
+
+Include the LotNight version, operating system and browser where relevant.
+
+## Additional context
+
+Include relevant screenshots or logs with credentials and personal data removed.
+
+For security vulnerabilities, follow the [private reporting policy](../SECURITY.md).
